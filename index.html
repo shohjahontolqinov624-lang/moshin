@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Avtomobil Poyga O'yini</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <canvas id="gameCanvas"></canvas>
+        
+        <div id="ui">
+            <div>Ball: <span id="score">0</span></div>
+            <div>Masofa: <span id="distance">0</span>m</div>
+            <div>Eng yaxshi natija: <span id="bestScore">0</span></div>
+        </div>
+        
+        <div class="fuel-bar">
+            <div class="fuel-fill" id="fuelBar"></div>
+        </div>
+        
+        <div class="speedometer">
+            <div>
+                Tezlik<br>
+                <span id="speedValue">0</span> km/h
+            </div>
+        </div>
+        
+        <div id="instructions">
+            ← → klavishlari: Mashina harakati<br>
+            ↑ klavishi: Tezlashtirish<br>
+            ↓ klavishi: Sekinlashtirish<br>
+            SPACE: Sakrash
+        </div>
+        
+        <div id="gameOver">
+            <h2>O'yin Tugadi!</h2>
+            <div>Sizning ballingiz: <span id="finalScore">0</span></div>
+            <div>Bosib o'tgan masofa: <span id="finalDistance">0</span>m</div>
+            <button class="btn" onclick="restartGame()">Qayta boshlash</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
